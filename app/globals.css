@@ -15,3 +15,7 @@
 .filter-row label{color:#f7efe3}
 .filter-row input,.filter-row select{background:#fff;border:1px solid #e8e0d4;padding:8px 9px}
 .filter-row .reset-button{color:#fff;border-bottom-color:#e8ab3e}
+/* Keep the floating search card above the stats strip instead of clipping it. */
+.hero{overflow:visible;z-index:2}
+.stats-strip{position:relative;z-index:1}
+@media(max-width:720px){.stats-strip{padding-top:11rem}}
